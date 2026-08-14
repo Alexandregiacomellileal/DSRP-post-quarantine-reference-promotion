@@ -17,4 +17,4 @@ Relation: IsSupplementTo
 
 **Repository URL:** https://github.com/Alexandregiacomellileal/DSRP-post-quarantine-reference-promotion
 
-**Repository DOI:** TO BE ASSIGNED BY ZENODO
+**Repository DOI:** https://doi.org/10.5281/zenodo.21938913
