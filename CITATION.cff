@@ -6,6 +6,8 @@ authors:
   - family-names: "Leal"
     given-names: "Alexandre Giacomelli"
 date-released: 2026-08-14
+version: "1.0.0"
+doi: "10.5281/zenodo.22080042"
 license: MIT
 repository-code: "https://github.com/Alexandregiacomellileal/DSRP-post-quarantine-reference-promotion"
 keywords:
