@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and archived release."
+title: "DSRP: Delayed Shadow Reference Promotion for Open-Set Electrical Fault Diagnosis"
+type: software
+authors:
+  - family-names: "Leal"
+    given-names: "Alexandre Giacomelli"
+date-released: 2026-08-14
+license: MIT
+repository-code: "https://github.com/Alexandregiacomellileal/DSRP-post-quarantine-reference-promotion"
+keywords:
+  - fault diagnosis
+  - reliability
+  - open-set diagnosis
+  - adaptive reference
+  - shadow reference
+  - concept drift
+  - uncertainty
