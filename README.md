@@ -7,6 +7,10 @@ Reproducibility materials for the manuscript:
 Author: Alexandre Giacomelli Leal  
 Affiliation: Independent Researcher, Brazil
 
+## Archived release
+
+Zenodo DOI: https://doi.org/10.5281/zenodo.21938913
+
 ## Scope
 
 DSRP addresses what happens **after** an adaptive diagnostic reference candidate has already been quarantined because its immediate commitment is considered unsafe.
