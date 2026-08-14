@@ -86,3 +86,8 @@ pip install -r requirements.txt
 ## License
 
 Code is released under the MIT License. Dataset usage remains subject to the benchmark's own license and terms.
+
+## Manuscript availability
+
+The manuscript itself is not distributed in this repository before journal submission.
+This public repository is limited to code, frozen result tables, figures, and reproducibility documentation.
