@@ -1,0 +1,5 @@
+model,features,heldout_station,train_n,test_n,test_benign_n,test_fault_n,AUROC,balanced_accuracy,benign_specificity,fault_sensitivity
+shadow_top2,median_shadow_shift+ slope_shadow,S2,21,42,35,7,1.0,1.0,1.0,1.0
+shadow_top2,median_shadow_shift+ slope_shadow,S3,50,13,9,4,1.0,0.875,1.0,0.75
+shadow_top4,median_shadow_shift+ slope_shadow+ slope_compat+ first_gap,S2,21,42,35,7,1.0,1.0,1.0,1.0
+shadow_top4,median_shadow_shift+ slope_shadow+ slope_compat+ first_gap,S3,50,13,9,4,1.0,0.875,1.0,0.75
